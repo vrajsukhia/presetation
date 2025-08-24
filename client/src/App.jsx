@@ -1,6 +1,11 @@
 import React from 'react';
 import AppSlider from './AppSlider';
+import { ParallaxProvider } from 'react-scroll-parallax';
 
 export default function App() {
-  return <AppSlider />;
+  return (
+    <ParallaxProvider>
+      <AppSlider />
+    </ParallaxProvider>
+  );
 }
